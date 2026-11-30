@@ -12,6 +12,10 @@ We wanted a workspace that felt simple, smooth, and genuinely helpful. Something
 
 Kairo, our AI agent, is there to support you wherever you are in the platform. Coline Tab suggests what you might need next within a blink. Your work grows into a knowledge graph that becomes more helpful the more you use it.
 
+## Upstream
+
+[Upstream](https://upstream.codes) (upstream.codes) is our hosted Git forge and GitHub alternative, built for AI coding agents. Every repository runs on Upstream Rapid, our Git engine, which takes 10,527 pushes a second to one repository. Free private repositories, reviews and merge queues: [upstream.codes](https://upstream.codes).
+
 ## How We Build
 
 Take care with the details. Move with purpose. Keep things human. Create tools that feel good to use.
